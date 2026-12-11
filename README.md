@@ -34,6 +34,7 @@ Generate video from text prompts. The core AI video tech.
 | [Haiper](https://haiper.ai) | Free | Quick clips | 2-4 second generations. Good quality for free. |
 | [Genmo](https://genmo.ai) | Freemium | Mochi model | Open weights available. |
 | [PixVerse](https://pixverse.ai) | Freemium | Stylized content | Good for anime/artistic styles. |
+| [Cirrela](https://cirrela.com) | From €9/mo | Beginners | One sentence or photo to video with sound; price shown before rendering; failed renders refunded. |
 
 ## AI Avatars & Talking Heads
 
