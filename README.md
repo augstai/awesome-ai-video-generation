@@ -34,6 +34,7 @@ Generate video from text prompts. The core AI video tech.
 | [Haiper](https://haiper.ai) | Free | Quick clips | 2-4 second generations. Good quality for free. |
 | [Genmo](https://genmo.ai) | Freemium | Mochi model | Open weights available. |
 | [PixVerse](https://pixverse.ai) | Freemium | Stylized content | Good for anime/artistic styles. |
+| [Bonega.ai](https://bonega.ai/en) | Web USD $10/130 credits, $9/mo or $49/mo | Extending 9:16 and 16:9 clips | Generates video from text or images and supports chaining credit-consuming extensions on uploads. |
 
 ## AI Avatars & Talking Heads
 
