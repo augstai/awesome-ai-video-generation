@@ -146,6 +146,7 @@ Build video AI into your products.
 | [HeyGen API](https://docs.heygen.com) | Enterprise avatars | Custom integrations |
 | [Sync Labs API](https://docs.synclabs.so) | Lip sync | High-quality sync |
 | [Luma API](https://docs.lumalabs.ai) | Dream Machine | Video generation |
+| [Seedance MCP](https://github.com/AceDataCloud/SeedanceMCP) | Prompt- and reference-frame video generation with existing-task lookup | [Setup and tool reference](https://docs.acedata.cloud/en/mcp/seedance), with metered generation |
 
 ## Learning Resources
 
