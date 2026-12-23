@@ -67,6 +67,7 @@ Tools specifically built for performance marketing and ad creative.
 | [Waymark](https://waymark.com) | $50+/mo | Local business ads | TV commercial quality |
 | [Munch](https://getmunch.com) | $49-199/mo | Repurposing | Long-form to clips |
 | [Opus Clip](https://opus.pro) | $19-99/mo | Clip extraction | AI picks best moments |
+| [Sprites](https://www.sprites.ai) | From $29/mo | Teams running paid ads | Makes image and video ads and runs them on Meta, Google, LinkedIn, TikTok and Reddit. |
 
 ## Video Editing & Enhancement
 
