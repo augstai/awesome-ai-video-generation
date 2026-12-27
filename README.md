@@ -113,6 +113,7 @@ Animate still images.
 | [MyHeritage Deep Nostalgia](https://myheritage.com) | Old photos | Consumer-focused |
 | [Kaiber](https://kaiber.ai) | Music videos | Artistic style transfer |
 | [LeiaPix](https://leiapix.com) | 3D depth | 2D to 3D conversion |
+| [LobbyClip](https://www.lobbyclip.com/) | Friends, couples and pet duo clips | Two photos to short videos; paid generation from $4.99 with a limited conditional trial. |
 
 ## Open Source
 
