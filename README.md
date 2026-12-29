@@ -83,6 +83,7 @@ AI-powered editing, not generation.
 | [Topaz Video AI](https://topazlabs.com) | $299 one-time | Upscaling | Best-in-class enhancement |
 | [Runway (Edit)](https://runwayml.com) | $15-76/mo | Advanced effects | Inpainting, remove objects |
 | [Wisecut](https://wisecut.video) | $15-57/mo | Auto-editing | Removes silences, pauses |
+| [VidTidy](https://vidtidy.cn) | Freemium (50 free credits on signup) | Creators cleaning their own footage | Remove burned-in subtitles/watermarks/logos, HD restore, transcript extraction, AI authenticity-trace checks |
 
 ## Lip Sync & Voice
 
